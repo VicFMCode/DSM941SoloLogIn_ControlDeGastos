@@ -11,6 +11,7 @@ import com.example.dsm941controldegastos.service.AuthService // Importación COR
 import com.example.dsm941controldegastos.databinding.ActivityLoginBinding
 import com.google.android.gms.auth.api.signin.GoogleSignIn
 import kotlinx.coroutines.launch
+import android.util.Log
 
 class LoginActivity : AppCompatActivity() {
 
@@ -109,7 +110,10 @@ class LoginActivity : AppCompatActivity() {
                             Toast.makeText(this@LoginActivity, "Google Sign-In successful.", Toast.LENGTH_SHORT).show()
                             navigateToMain()
                         }
+
                         .onFailure { exception ->
+                            // ¡AGREGA ESTO para ver el error completo!
+                            Log.e("LoginActivity", "Firebase Google Sign-In Failed:", exception)
                             Toast.makeText(this@LoginActivity, "Firebase Error: ${exception.message}", Toast.LENGTH_LONG).show()
                         }
                 }

@@ -1,5 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <!-- Strings existentes -->
     <string name="app_name">DSM941ControlDeGastos</string>
     <string name="default_web_client_id">1044979475293-hfm69292oh3ueb8justd1v2vnbv07pgd.apps.googleusercontent.com</string>
+
+    <!-- Strings añadidos para LoginActivity -->
+    <string name="welcome_title">Bienvenido</string>
+    <string name="hint_email">Correo Electrónico</string>
+    <string name="hint_password">Contraseña</string>
+    <string name="action_login">Iniciar Sesión</string>
+    <string name="action_google_sign_in">Iniciar Sesión con Google</string>
+    <string name="link_register">¿No tienes cuenta? Regístrate aquí.</string>
+
+    <!-- Placeholder temporal para Register Activity -->
+    <string name="action_register">Registrarse</string>
 
 </resources>
